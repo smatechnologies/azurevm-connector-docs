@@ -12,6 +12,14 @@ tags:
 
 ## 26
 
+### 26.0.1
+
+*10/2026*
+
+#### Bug fixes
+
+**Upgraded the Jackson libraries from 2.18.2 to 2.18.11, including the Jackson libraries that the connector uses indirectly.**
+
 ### 26.0.0
 
 *05/2026*
